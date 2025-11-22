@@ -1,0 +1,49 @@
+:root {
+  /* Color Palette - Premium & Modern */
+  --color-primary: #2563eb; /* Royal Blue */
+  --color-primary-dark: #1e40af;
+  --color-secondary: #10b981; /* Emerald Green */
+  --color-accent: #f59e0b; /* Amber */
+  --color-danger: #ef4444; /* Red */
+  
+  --color-bg-main: #f8fafc; /* Slate 50 */
+  --color-bg-card: #ffffff;
+  --color-bg-sidebar: #1e293b; /* Slate 800 */
+  
+  --color-text-main: #0f172a; /* Slate 900 */
+  --color-text-muted: #64748b; /* Slate 500 */
+  --color-text-light: #f1f5f9; /* Slate 100 */
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  min-height: 100vh;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
